@@ -1,0 +1,27 @@
+
+
+       <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>validation</title>
+  
+</head>
+<form>
+  <label for="email">Email:</label><br>
+
+  <input 
+    type="email"
+    id="email"
+    name="email"
+    pattern="^(?!.*\.\.)[A-Za-z0-9]+([._%+-]?[A-Za-z0-9]+)*@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,63}$"
+    title="Enter a valid email (e.g. user@example.com)"
+    required
+  >
+
+  <br><br>
+  <button type="submit" style="background-color:rgba(1, 81, 121, 0.766) ;border-radius: 5px;color: white;">Submit</button>
+</form>
+</body>
+</html>
